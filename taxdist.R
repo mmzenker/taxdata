@@ -1,9 +1,10 @@
 ##################################################################################
 ##################################################################################
 #This is part of the research article:
-#"Intertwining traditional and molecular taxonomy through a database monitoring 
-#approach: an example with insects of medical relevance" published on the journal
-#Royal Society Open Science
+#"Low coverage of species constrains the use of DNA barcoding to assess biodiversity
+#of dipteran taxa of medical relevance: building a monitoring approach to improve data 
+#availability in the databases" to be published on the journal
+#Medical and Veterinary Entomology
 ##################################################################################
 ##################################################################################
 
